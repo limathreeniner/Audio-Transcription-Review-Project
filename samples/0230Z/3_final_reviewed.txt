@@ -1,0 +1,189 @@
+RPLL-App-Dep-124800-Nov-02-2025-0230Z
+ 
+APP: <anon type="Philippine"/> four five four, descend one one thousand, QNH one zero one two.
+
+PILOT: <unclear/>
+
+APP: <anon type="Airphil"/> two eight one five, turn left heading one five zero.
+
+PILOT: Left heading one five zero, <anon type="Airphil"/> two eight one five.
+
+PILOT: <unclear/>
+
+APP: <anon type="Philippine"/> four five four, say again?
+
+PILOT: <anon type="Philippine"/> four five four, descending <unclear/>.
+
+APP: Roger, heading three four five, approved.
+
+PILOT: <unclear/>
+
+APP: <anon type="Blue Jay"/>  six seven one three, contact one two five seven.
+
+PILOT: <unclear/>.
+
+APP: Roger, direct NATAY approved, final one two four four.
+
+APP: <anon type="Cool Red"/> two one six, direct NATAY approved, final one two four decimal four.
+
+PILOT: one two four four, <anon type="Cool Red"/> two one six. Good day.
+
+APP: Good day.
+
+PILOT: Approach, <anon type="Airphil"/> one three two, heading one seven zero, <unclear/>.
+
+APP: <anon type="Airphil"/> one three two, radar contact, LAIYA, LAIYA five papa, descend one one thousand QNH one zero one two, expect ILS two four.
+
+PILOT: LAIYA five papa, descend one one thousand, QNH one zero one two, ILS two four.
+
+APP: Roger. <anon type="Philippine"/> four five four, descend one zero thousand, when cleared of weather, direct IPATA.
+
+PILOT: Descend one one thousand, cleared of weather, direct IPATA, <anon type="Philippine"/> four five four.
+
+APP: Roger. <anon type="Airphil"/> Two one eight five, direct IPATA.
+
+PILOT: Direct IPATA, <anon type="Airphil"/> Two one eight five.
+
+APP: <anon type="Cool Red"/> two one seven, contact one two five seven.
+
+PILOT: One two five seven, <anon type="Cool Red"/> two one seven.
+
+PILOT: <anon type="Airphil"/> Two one eight five, request heading one three zero, descending due weather.
+
+APP: <anon type="Airphil"/> Two one eight five, heading one three zero approved.
+
+PILOT: Heading one three zero approved, <anon type="Airphil"/> Two one eight five, thank you.
+
+PILOT: Approach, <anon type="Philippine"/> four five four, request direct <unclear/>, when cleared of weather. 
+
+APP: Roger, and when cleared of weather, proceed direct <unclear/>.
+
+PILOT: When cleared of weather, direct <unclear/>, <anon type="Philippine"/> four five four, thank you.
+
+PILOT: Approach, <anon type="Airphil"/> two one three two, request to maintain heading two five zero.
+
+APP: Call sign?
+
+PILOT: <anon type="Airphil"/> two one three two, Sir.
+
+APP: <anon type="Airphil"/> two one three two, say again? 
+
+PILOT: Request to maintain heading three five zero after POLIO.
+
+APP: Roger, maintain heading three five zero after POLIO.
+
+PILOT: Maintain heading three five zero after POLIO, <anon type="Airphil"/> two one three two.
+
+PILOT: <anon type="Philippine"/> four five four, cleared of weather, <unclear/>.
+
+APP: Roger, descend niner thousand.
+
+PILOT: Descend niner thousand, <anon type="Philippine"/> four five four.
+
+PILOT: <anon type="Cebu"/> six one seven, heading one eight zero, climbing seven thousand.
+
+APP: <anon type="Cebu"/> six one seven, radar contact, climb level one five zero.
+
+PILOT: Climb one five zero, <anon type="Cebu"/> six one seven.
+
+APP: <anon type="Airphil"/> two eight one five, contact one two five seven.
+
+PILOT:  <anon type="Airphil"/> two eight, Sir. Good day. Bye bye.
+
+APP: ‘kay.
+
+APP: <anon type="Philippine"/> four five four, seven papa arrival, final one two four four.
+
+PILOT: Seven papa arrival, say again after, <anon type="Philippine"/> four five four?
+
+APP: Contact final one two four four.
+
+PILOT: One two four four, <anon type="Philippine"/> four five four.
+
+APP: <anon type="Airphil"/> two one three two, descend one zero thousand.
+
+PILOT: Descend one zero thousand, <anon type="Airphil"/> two one three two.
+
+APP: <anon type="Cebu"/> six one seven, turn left heading one four zero.
+
+PILOT: Heading one four zero, <anon type="Cebu"/> six one seven.
+
+APP: Confirm <anon type="RPC"/> nine six two.
+
+PILOT: <anon type="RPC"/> nine six two, good morning, go ahead.
+
+APP: Roger, <anon type="RPC"/> zero nine six two, cleared CLARK via MUNTI, track two seven, join MUNTI, level one four zero, squawk one two one three.
+
+PILOT: Roger. 
+
+APP: <anon type="Cebu"/> six one seven, climb flight level two three zero, standby left turn, Airbus three two zero, twelve o'clock.
+
+PILOT: Okay, climb flight level two three zero, looking out, <anon type="Cebu"/> six one seven.
+
+PILOT: Manila, <anon type="Cebu"/> five eight five.
+
+APP: Callsign?
+
+PILOT: Manila, <anon type="Cebu"/> five eight five.
+
+APP: <anon type="Cebu"/> five eight five, radar contact, climb flight level one five zero, direct IPATA.
+
+PILOT: Climb flight level one five zero, direct IPATA, <anon type="Cebu"/> five eight five.
+
+APP: <anon type="Cebu"/> six one seven, able direct IPATA. 
+
+PILOT: Request to maintain this heading for the next ten miles, Sir, due weather.
+
+APP: Roger, and <anon type="Cebu"/> six one seven, contact one two five seven. Good day.
+
+PILOT: One two five seven, <anon type="Cebu"/> six one seven.
+
+PILOT: Approach, <anon type="Blue Jay"/> six one two niner, good morning.
+
+APP: <anon type="Blue Jay"/> six one two niner, good morning, radar contact, maintain level one seven zero.
+
+PILOT: Maintain one seven zero, <anon type="Blue Jay"/> six one two niner.
+
+APP: <anon type="Airphil"/> two one three two, descend niner thousand, when clear of weather, direct NATAY.
+
+PILOT: Descend niner thousand, when clear of weather, direct NATAY, <anon type="Airphil"/> two one three two.
+
+PILOT: Approach, <anon type="Blue Jay"/> six one two niner, request right heading one eight zero.
+
+APP: <anon type="Blue Jay"/> six one two niner, approved.
+
+PILOT: One eight zero, <anon type="Blue Jay"/> six one two niner.
+
+PILOT: Approach, <anon type="Airphil"/> two one three two, request heading zero one zero, sir.
+
+APP: <anon type="Airphil"/> two one three two, heading zero one zero approved, final one two four decimal four.
+
+PILOT: Final one two four decimal four, <anon type="Airphil"/> two one three two.
+
+APP: <anon type="Cebu"/> five eight five, climb flight level two five zero.
+
+PILOT: Two five zero, <anon type="Cebu"/> five eight five.
+
+PILOT: Approach, <anon type="Blue Jay"/> six one two niner, request heading one seven zero.
+
+APP: Heading one seven zero, approved.
+
+PILOT: Thanks, sir, <anon type="Blue Jay"/> six one two niner.
+
+PILOT: Approach, Magandang umaga, <anon type="Philippine"/> five zero seven, maintaining runway heading seven thousand.
+
+APP: <anon type="Philippine"/> five zero seven, Magandang umaga, radar contact, climb flight level one five zero, direct BUCAL.
+
+PILOT: <anon type="Philippine"/> five zero seven, confirm direct MALAY?
+
+APP: Uh, direct BUCAL.
+
+PILOT: Direct BUCAL, Salamat. Five zero seven.
+
+PILOT: Approach, <anon type="Cool Red"/> two two one, climb seven thousand, left heading two four zero.
+
+APP: <anon type="Cool Red"/> two two one, radar contact, turn left direct VERDE, climb flight level one five zero.
+
+PILOT: Left direct VERDE, climb flight level one five zero, <anon type="Cool Red"/> two two one.
+
+APP: <anon type="Cebu"/> five eight five, contact <unclear/>.

@@ -1,0 +1,315 @@
+**RPLL-App-Dep-124800-Nov-02-2025-0330Z**
+
+PILOT: Subang Tower, good morning, good morning, Subang Tower.
+
+PILOT: Subang seven niner one, request heading one four zero initially, <unclear/> weather.
+
+APP: Subang seven niner one, heading one four zero approved, and stand by.
+
+PILOT: Heading one four zero approved, Subang seven niner one.
+
+PILOT: Tower, <unclear/> two niner six three, good morning.
+
+APP: Tower, <unclear/> two niner six three, good morning, radar contact, climb flight level one five zero, direct BUCAL, confirm final level.
+
+PILOT: Final level, sir, two zero zero, climb one five zero, direct BUCAL, <unclear/>.
+
+APP: Roger.
+
+APP: Subang seven niner one, climb flight level two five zero.
+
+PILOT: Climb flight level two five zero, Subang seven niner one.
+
+PILOT: Approach, <unclear/> one one two, good morning, passing five thousand one hundred for seven thousand.
+
+APP: <unclear/> one one two, radar contact, climb flight level two five zero, turn left direct JOMALIG.
+
+PILOT: Left direct JOMALIG, flight level two five zero, <unclear/> one one two.
+
+APP: Roger.
+
+PILOT: Approach, <unclear/> five seven seven four, good morning, descend to flight level one six zero, direct BUCAL, copy <unclear/>.
+
+APP: <unclear/> five seven seven four, radar contact, direct BUCAL, descend one zero thousand, QNH one zero one one, ILS two four.
+
+PILOT: <unclear/> five seven seven four, QNH one zero one one, direct BUCAL, descend one zero thousand.
+
+APP: Roger.
+
+PILOT: Approach, <unclear/> two niner six zero.
+
+APP: <unclear/> two niner six zero, radar contact, LAIYA five romeo, BUCAL, descend one zero thousand, QNH one zero one one, ILS two four.
+
+PILOT: Roger.
+
+PILOT: Approach, Subang seven niner one, request to maintain deviation one zero miles from your QNH.
+
+APP: Subang seven niner one, and verify heading.
+
+PILOT: Request to maintain heading one three five now, roger.
+
+APP: Roger, fly heading one three five until <unclear/>.
+
+PILOT: Heading one three five, Subang seven niner one, thank you.
+
+APP: Roger.
+
+APP: <unclear/> five seven seven four, good morning, radar contact, fly heading of three four zero, descend one one thousand, QNH one zero one one, ILS two four.
+
+PILOT: Roger.
+
+APP: <unclear/> two niner six three, request higher.
+
+APP: <unclear/> two niner six three, climb now flight level two zero zero.
+
+PILOT: Climb two zero zero, thank you, <unclear/> two niner six three.
+
+APP: Roger.
+
+APP: <unclear/> five seven seven four, direct NATAI.
+
+PILOT: Direct NATAI, <unclear/> five seven seven four.
+
+APP: Roger.
+
+PILOT: Approach, <unclear/> two five two two, flight level one niner zero, descend via <unclear/>, good morning.
+
+APP: <unclear/> two five two two, good morning, radar contact, revise, for spacing, turn left heading three three zero, descend flight level one three zero, ILS two four.
+
+PILOT: Heading three three zero, descend flight level one three zero, ILS approach runway two four, <unclear/> two five two two.
+
+APP: Roger.
+
+PILOT: Approach, <unclear/> two five two two, descend via flight level one four zero, ILS two four.
+
+APP: <unclear/> two five two two, radar contact, fly heading three two five, descend flight level one four zero, expect ILS two four.
+
+PILOT: Three two five, descend, descend one four zero.
+
+APP: Roger.
+
+PILOT: <unclear/> three zero niner four, heading three three zero, approach.
+
+APP: <unclear/> three zero niner four, stop, descend flight level one four zero.
+
+PILOT: Roger.
+
+APP: <unclear/> seven niner one, contact one two five decimal seven.
+
+PILOT: One two five decimal seven, <unclear/> seven niner one, direct.
+
+APP: <unclear/> five one eight zero, contact one three two decimal zero.
+
+APP: <unclear/> seven niner zero zero, direct NATAI, <unclear/> direct CABESA, descend one zero thousand.
+
+PILOT: Direct CABESA, descend one zero thousand, <unclear/> seven niner zero zero.
+
+APP: <unclear/> two seven seven four, descend eight thousand, final one two four decimal four.
+
+PILOT: Thank you, <unclear/>.
+
+APP: You're welcome.
+
+APP: You're welcome.
+
+APP: <unclear/> seven niner zero zero, final one two four decimal four.
+
+PILOT: One two four decimal four, <unclear/> seven niner zero zero, good day.
+
+APP: Good day.
+
+APP: <unclear/> two five two two, speed two three zero knots.
+
+PILOT: Two three zero knots, <unclear/> seven niner zero zero.
+
+APP: <unclear/> two two zero, reduce speed two three zero knots.
+
+PILOT: <unclear/> two two zero, speed two three zero knots.
+
+PILOT: Speed two three zero knots, <unclear/> seven niner zero zero.
+
+APP: <unclear/> seven niner zero zero, heading three six zero, due ILS.
+
+APP: <unclear/> two five two two, heading three six zero, approved.
+
+PILOT: Heading three six zero, approved, <unclear/> seven niner zero zero.
+
+APP: <unclear/> three zero niner four, descend flight level one three zero.
+
+PILOT: Descend one three zero, <unclear/> three zero niner four.
+
+APP: <unclear/> three zero niner four, advise ready for right turn.
+
+PILOT: Ready for right turn, <unclear/> three zero niner four.
+
+APP: Roger, turn right heading zero zero five.
+
+PILOT: Right heading zero zero five, <unclear/> three zero niner four.
+
+APP: <unclear/> two five two two, heading zero one zero, approved.
+
+APP: <unclear/> three zero niner four, descend one one thousand.
+
+PILOT: One one thousand, <unclear/> three zero niner four.
+
+PILOT: Approach, <unclear/> two eight five three.
+
+APP: <unclear/> two eight five three, radar contact, climb flight level one three zero.
+
+PILOT: Climb flight level one three zero.
+
+APP: <unclear/> two two zero, turn right heading three six zero.
+
+APP: <unclear/> three zero niner four, heading zero one five, final one two four decimal four.
+
+PILOT: Heading zero one five and one two four decimal four, <unclear/> three zero niner four.
+
+PILOT: <unclear/> one one two, request possible direct <unclear/>.
+
+APP: <unclear/> one one two, roger, for request one two eight decimal seven.
+
+PILOT: One two eight decimal seven, good day, <unclear/> one one two.
+
+APP: <unclear/> two two zero, able right heading zero three zero.
+
+APP: Roger, turn right heading zero three zero.
+
+APP: <unclear/> two eight five three, request heading one six five.
+
+PILOT: Request heading one six five, <unclear/> two two zero.
+
+APP: Roger, and able heading of one four zero.
+
+PILOT: Negative, <unclear/> two eight five three, one six five.
+
+APP: Roger, fly heading one six five, climb flight level one five zero.
+
+PILOT: Climb flight level one five zero, heading one six five.
+
+APP: <unclear/> two niner six three, contact one three two decimal seven.
+
+PILOT: <unclear/> two niner six three, contact one three two decimal seven.
+
+PILOT: One three two decimal seven, <unclear/> two niner six three, thank you sir.
+
+APP: <unclear/> two five two two, request heading zero two zero, <unclear/> two two zero.
+
+APP: <unclear/> two five two two, heading zero two zero, approved, final one two four decimal four.
+
+PILOT: Zero two zero, approved, one two four decimal four, <unclear/>.
+
+APP: Good day.
+
+APP: <unclear/> two eight five three, climb flight level two five zero.
+
+APP: <unclear/> two two zero, descend flight level one three zero.
+
+PILOT: <unclear/> two eight five three, the weather requests a direct <unclear/>.
+
+APP: <unclear/> two eight five three, roger, stand by for direct <unclear/>.
+
+PILOT: Stand by for direct <unclear/>.
+
+APP: <unclear/> two eight five three, as per control, wind <unclear/>, fly heading one two five.
+
+PILOT: Wind <unclear/>, heading one two five, <unclear/> two eight five three.
+
+APP: <unclear/> two eight five three, contact one two five decimal seven.
+
+PILOT: One two five decimal seven, please.
+
+APP: Thank you.
+
+APP: <anon type="Cebu"/> two two zero, descend one one thousand, final one two four decimal four.
+
+APP: Approach, good morning, <unclear/> two nine seven three, heading one five zero, climbing seven thousand.
+
+APP: <unclear/> two nine seven three, radar contact, climb flight level one five zero, direct <unclear/>.
+
+PILOT: Able, again proceed direct <unclear/>, climb flight level one five zero, <unclear/> two nine seven three.
+
+APP: Roger. Okay, proceed direct <unclear/>, <unclear/> two nine seven three.
+
+PILOT: And <unclear/> two nine seven three, request heading one four zero, due weather.
+
+APP: <unclear/> two nine seven three, heading one four zero, approved.
+
+PILOT: Heading one four zero, thank you, <unclear/> two nine seven three.
+
+APP: <unclear/> two nine seven three, contact one two five decimal seven.
+
+PILOT: One two five decimal seven, <unclear/> two nine seven three.
+
+PILOT: Manila Approach, <unclear/> two one three, good afternoon, direct <unclear/>, climbing seven thousand.
+
+APP: <unclear/> two one three, radar contact, climb flight level one five zero.
+
+PILOT: Climb flight level one five zero, <unclear/> two one three.
+
+PILOT: <unclear/> two one three, weather deviation required, heading one five five.
+
+APP: Roger, heading one five five, approved.
+
+PILOT: Heading one five five, <unclear/> two one three, thank you.
+
+PILOT: Approach, good morning, <unclear/> three eight five, turning left heading two four zero, climbing seven thousand.
+
+APP: <unclear/> three eight five, good morning, radar contact, turn left direct IPATA, climb flight level one five zero.
+
+PILOT: Left direct IPATA, climb flight level one five zero, <unclear/> three eight five.
+
+APP: <unclear/> two one three, contact one two five decimal seven.
+
+PILOT: One two five decimal seven, <unclear/> two one three, good day.
+
+PILOT: Approach, <unclear/> three eight five, request weather deviation, one zero miles right of track.
+
+APP: <unclear/> three eight five, one zero right approved, contact one two five decimal seven.
+
+PILOT: One zero right approved, one two five decimal seven, <unclear/> three eight five.
+
+PILOT: <unclear/> three four four five, turning left direct VERDE, climbing seven thousand.
+
+APP: <unclear/> three four four five, radar contact, climb flight level one five zero.
+
+PILOT: Climb one five zero, <unclear/> three four four five.
+
+PILOT: Approach, good morning, <unclear/> three five eight, heading two four zero, climbing seven thousand.
+
+APP: <unclear/> three five eight, good morning, radar contact, turn left heading one four zero, climb flight level one five zero.
+
+PILOT: Left heading one four zero, and climb flight level one five zero, <unclear/> three five eight.
+
+PILOT: Passing one one thousand, <unclear/> three four four five.
+
+APP: <unclear/> three four four five, for higher, contact one two five decimal seven.
+
+PILOT: One two five decimal seven, good day, <unclear/> three four four five.
+
+APP: Good day.
+
+APP: <unclear/> three five eight, climb flight level two one zero.
+
+PILOT: Climb flight level two one zero, <unclear/> three five eight.
+
+APP: <unclear/> three five eight, heading one six zero approved.
+
+PILOT: Heading one six zero, <unclear/> three five eight.
+
+APP: <unclear/> three five eight, good afternoon, radar contact, on the five papa arrival, descend one zero thousand, QNH one zero one one, expect ILS two four.
+
+PILOT: QNH one zero one one, expect ILS two four.
+
+APP: <unclear/> nine zero eight, Approach, radar contact, <unclear/> IAF five papa arrival, descend one one thousand.
+
+PILOT: <unclear/>
+
+PILOT: Manila Approach, <unclear/> nine zero three, climbing seven thousand, heading two one zero.
+
+APP: <unclear/> nine zero three, radar contact, turn left direct VERDE, climb flight level one five zero.
+
+PILOT: Turn left direct VERDE, climb flight level one five zero, <unclear/> nine zero three.
+
+PILOT: <unclear/>
+
+APP: <unclear/> nine zero three, radar contact, stand by for lower.

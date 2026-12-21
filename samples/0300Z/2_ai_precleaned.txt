@@ -1,0 +1,229 @@
+**RPLL-App-Dep-124800-Nov-02-2025-0300Z**
+
+PILOT: Approach, good morning, <anon type="Philippine"/> five zero seven, maintain heading seven thousand.
+
+APP: <anon type="Philippine"/> five zero seven, good morning, radar contact, climb flight level one five zero, direct BUCAL.
+
+PILOT: <unclear/> one five zero, confirm direct MALAI?
+
+PILOT: Direct BUCAL.
+
+PILOT: Direct BUCAL, thank you, <anon type="Philippine"/> five zero seven.
+
+APP: Roger. Approach, <unclear/> two two one, climb seven thousand, left heading two four zero.
+
+APP: <unclear/> two two one, radar contact, turn left direct VERDE, climb flight level one five zero.
+
+PILOT: Left direct VERDE, climb flight level one five zero, <unclear/> two two one.
+
+APP: <anon type="Cebu"/> five eight five, contact <unclear/>.
+
+PILOT: <unclear/> two two one, contact <unclear/>.
+
+PILOT: <unclear/> two two one.
+
+PILOT: Approach, <anon type="Cebu"/> eight five three, climbing seven thousand, heading two one zero.
+
+APP: <anon type="Cebu"/> eight five three, radar contact, direct VERDE, climb flight level one five zero.
+
+PILOT: Direct VERDE, climb flight level one five zero, <anon type="Cebu"/> eight five three.
+
+APP: Roger.
+
+PILOT: Heading one five zero. <anon type="Blue Jay"/> six one two niner, confirm flight level one five zero.
+
+PILOT: Negative, heading one five zero, request left heading one five zero.
+
+APP: Roger, heading one five zero approved.
+
+PILOT: Negative, <anon type="Blue Jay"/> six one two niner.
+
+APP: <anon type="Philippine"/> five zero seven, contact one three two decimal seven.
+
+PILOT: One three two decimal seven, <anon type="Cebu"/> five zero seven, good day.
+
+APP: Good day.
+
+APP: <anon type="RPC"/> niner niner six two, identified, six one niner, change one one niner decimal niner.
+
+APP: <anon type="Cebu"/> eight five three, contact one two five decimal seven.
+
+PILOT: One two five decimal seven, <anon type="Cebu"/> eight five three.
+
+APP: <anon type="Blue Jay"/> six one two niner, go ahead.
+
+PILOT: Request left heading one four zero.
+
+APP: Roger, heading one four zero approved, contact one two five decimal seven.
+
+PILOT: One two five decimal seven, <anon type="Blue Jay"/> six one two niner.
+
+PILOT: Approach, climb <anon type="Cebu"/> seven eight one, climb seven thousand, direct VERDE.
+
+APP: <anon type="Cebu"/> seven eight one, radar contact, climb flight level one five zero.
+
+PILOT: Flight level one five zero, <anon type="Cebu"/> seven eight one.
+
+PILOT: <anon type="RPC"/> seven seven eight niner, Approach.
+
+APP: <anon type="RPC"/> seven seven eight niner, Approach.
+
+APP: <anon type="Cebu"/> seven eight one, contact one two five decimal seven.
+
+PILOT: One two five decimal seven, <anon type="Cebu"/> seven eight one.
+
+PILOT: Roger. Approach, good morning, <anon type="Cebu"/> six three five.
+
+PILOT: Approach, <anon type="Cebu"/> four five one, heading two four zero, climb seven thousand.
+
+APP: Standby, <anon type="Cebu"/> six four five, radar contact, direct BUCAL, standby, roger.
+
+PILOT: Confirm, direct BUCAL for <anon type="Cebu"/> six three five.
+
+APP: <anon type="Cebu"/> six three five, affirm.
+
+PILOT: Direct BUCAL, <anon type="Cebu"/> six three five.
+
+APP: <anon type="Cebu"/> six five one, radar contact, climb flight level one five zero, direct VERDE.
+
+PILOT: Confirm, sir, <anon type="Cebu"/> four five one.
+
+APP: <anon type="Cebu"/> four five one, affirm, turn left direct VERDE, climb flight level one five zero.
+
+PILOT: Turn left direct VERDE, climb flight level one five zero, <anon type="Cebu"/> four five one.
+
+APP: <anon type="Cebu"/> six three five, approaching seven thousand.
+
+APP: <anon type="Cebu"/> six three five, climb eight thousand.
+
+PILOT: Climb eight thousand, <anon type="Cebu"/> six three five.
+
+APP: <anon type="Cebu"/> six three five, climb flight level one five zero.
+
+PILOT: Climb flight level one five zero, <anon type="Cebu"/> six three five.
+
+PILOT: Approach, <anon type="Cebu"/> niner niner three, good morning, heading two four zero, climbing seven thousand.
+
+APP: <anon type="Cebu"/> niner niner three, good morning, radar contact, climb flight level one five zero, turn left direct VERDE.
+
+PILOT: Turn left direct VERDE, flight level one five zero, <anon type="Cebu"/> niner niner three.
+
+APP: <anon type="Cebu"/> four five one, request higher. Standby.
+
+APP: <anon type="Cebu"/> four five one, climb flight level two one zero.
+
+PILOT: Climb flight level two one zero, <anon type="Cebu"/> four five one.
+
+PILOT: Roger.
+
+PILOT: Good morning, Approach, <anon type="Cebu"/> six three five, go ahead, runway level one six.
+
+APP: <anon type="Airphil"/> two five four six, good morning, radar contact, IBAGO five papa arrival, descend one zero thousand, QNH one zero one one, ILS two four.
+
+PILOT: One thousand, ILS two four, ILS two five, direct IBAZA, traffic, runway two five left.
+
+APP: <anon type="Airphil"/> two five four six, direct IBAZA, approved.
+
+PILOT: IBAZA, direct IBAZA two five left.
+
+PILOT: <anon type="Cebu"/> four five one, your weather requesting up to one zero romeo.
+
+APP: <anon type="Cebu"/> four five one, one zero romeo approved.
+
+PILOT: One zero romeo approved, <anon type="Cebu"/> four five one.
+
+PILOT: Approach, <anon type="Cebu"/> niner niner three, request heading one six five to avoid some buildup.
+
+APP: <anon type="Cebu"/> niner niner three, heading one six five approved.
+
+PILOT: One six five approved, <anon type="Cebu"/> niner niner three, thank you.
+
+APP: <anon type="Cebu"/> six three five, climb flight level two four zero.
+
+PILOT: Climb flight level two four zero, <anon type="Cebu"/> six three five.
+
+PILOT: One zero romeo, one zero romeo, one zero romeo.
+
+APP: <anon type="Cebu"/> six three zero, radar contact, heading three three zero, descend one one thousand, QNH one zero one one, ILS two four.
+
+APP: <anon type="Cebu"/> four five one, request higher.
+
+APP: <anon type="Cebu"/> four five one, for higher, contact one two five decimal seven.
+
+PILOT: One two five decimal seven, good day, <anon type="Cebu"/> four five one.
+
+APP: Good day.
+
+APP: <anon type="Cebu"/> six three zero, and verify heading.
+
+PILOT: Roger, fly heading three zero zero, final one two four decimal four.
+
+APP: <anon type="Cebu"/> niner niner three, contact one two five decimal seven.
+
+PILOT: <anon type="Cebu"/> niner niner three, contact one two five decimal seven.
+
+PILOT: <anon type="Cebu"/> niner niner three, good day.
+
+APP: Good day.
+
+APP: <anon type="Cebu"/> six three five, contact one three two decimal seven.
+
+PILOT: One three two decimal seven, <anon type="Cebu"/> six three five, good day.
+
+APP: Good day.
+
+APP: <anon type="Cebu"/> four zero zero, good morning, radar contact, direct N540, IEA five papa arrival, descend one zero thousand, QNH one zero one one, ILS two four.
+
+PILOT: <anon type="Cebu"/> four zero zero, affirm.
+
+APP: <anon type="Airphil"/> two five four six, final one two four decimal four.
+
+PILOT: One two four decimal four, good day, <anon type="Airphil"/> two five four six.
+
+APP: Good day.
+
+PILOT: Good morning, <unclear/> five one eight zero, climbing seven thousand, heading two four zero.
+
+APP: <unclear/> five one eight zero, radar contact, climb flight level one eight zero.
+
+PILOT: Climb flight level one eight zero, <unclear/> five one eight zero.
+
+PILOT: <unclear/> four zero zero, approved, heading three six zero.
+
+PILOT: <unclear/> five one eight zero, direct BUCAL.
+
+APP: Direct BUCAL, <unclear/> five one eight zero.
+
+PILOT: Departure, <unclear/> three zero nine, turning left heading two four zero, out of five thousand for seven thousand.
+
+APP: <unclear/> three zero nine, good morning, radar contact, direct VERDE, climb flight level one five zero.
+
+PILOT: Direct VERDE now, cleared to climb flight level one five zero, <unclear/> three zero nine.
+
+PILOT: Roger.
+
+PILOT: <unclear/> three zero nine, request heading one six zero due to weather.
+
+APP: <unclear/> three zero nine, heading one six zero, approved.
+
+PILOT: Heading one six zero, <unclear/> three zero nine.
+
+APP: <anon type="Cebu"/> four zero zero, fly heading three four five, final one two four decimal four.
+
+PILOT: <unclear/> five one four zero, <unclear/> three zero nine.
+
+APP: <unclear/> three zero nine, contact one two five decimal seven.
+
+PILOT: One two five decimal seven, bye-bye, <unclear/> three zero nine.
+
+PILOT: Departure, <unclear/> three zero nine, good morning, climbing seven thousand, heading one five zero.
+
+APP: <unclear/> three zero nine, good morning, radar contact, turn left direct <unclear/> and climb flight level one five zero.
+
+PILOT: Left direct <unclear/> and climb flight level one five zero, <unclear/> three zero nine.
+
+PILOT: Departure, <unclear/> three zero nine.
+
+PILOT: <anon type="Cebu"/> seven niner one, request heading one four zero initially towards VERDE.
+
+APP: <anon type="Cebu"/> seven niner one, heading one four zero, approved and standby.

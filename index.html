@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATC transcription case study</title>
+<meta name="claude:search" content="A concise transcription review project built from air traffic control radio recordings. It maps a reviewer job's requirements to proof, shows before-and-after transcript excerpts, measured error rates of raw speech-to-text output, a four-step workflow and links to sample files. Clean aeronautical-chart look with blue and magenta on white.">
+<meta name="description" content="Case study: reviewing and correcting AI transcripts of 192 air traffic control radio recordings, 335,280 words.">
+<meta property="og:title" content="ATC transcription case study, John Raven C. Nuñez">
+<meta property="og:description" content="Reviewing and correcting AI transcripts of 192 air traffic control radio recordings, 335,280 words.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=B612:wght@400;700&family=B612+Mono&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1a22);--ink:light-dark(#13242e,#e8eef2);--mute:light-dark(#4d6170,#9db0bd);--blue:light-dark(#1f5fbf,#6aa3ff);--mag:light-dark(#c2187a,#ff5fb4);--pale:light-dark(#eaf1fb,#132634);--line:light-dark(#c9d6e4,#29404f);--bad:light-dark(#fdeef5,#2d1424)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:B612,Inter,sans-serif;line-height:1.1;margin:0 0 .5em}
+h1{font-size:clamp(32px,5vw,50px);letter-spacing:-0.02em}h2{letter-spacing:-0.015em}h2{font-size:clamp(24px,3vw,32px)}h3{font-size:18px}
+p{max-width:65ch}
+a{color:var(--blue)}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:auto}
+.alt{background:var(--pale)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.role{color:var(--mag);font-weight:600;margin:0 0 .3em}
+.lead{font-size:18px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:18px 24px;margin-top:24px}
+.figs b{display:block;font-variant-numeric:tabular-nums;font:700 clamp(26px,3.4vw,36px)/1.05 B612,sans-serif;color:var(--blue)}
+.figs span{color:var(--mute);font-size:14px}
+.cap{font-size:13px;color:var(--mute)}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:18px 0 8px}
+.pair div{border:1px solid var(--line);border-radius:6px;padding:14px;background:var(--bg)}
+.pair h3{font-size:14px;color:var(--mute);margin-bottom:8px}
+.raw{background:var(--bad)!important}
+pre{font:13.5px/1.6 "B612 Mono",ui-monospace,monospace;white-space:pre-wrap;margin:0;overflow-wrap:anywhere}
+.fix{margin:0 0 36px;padding-left:18px}
+.fix li{margin:4px 0}
+mark{background:none;color:var(--mag);font-weight:700}
+.steps{margin-top:24px}.steps ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.steps li{list-style:none;padding:44px 16px 0 0;position:relative}
+.steps li::before{content:"";position:absolute;top:14px;left:0;right:0;height:6px;background:var(--blue)}
+.steps li:last-child::before{right:auto;width:22px}
+.steps li::after{content:"";position:absolute;top:6px;left:0;width:22px;height:22px;border-radius:50%;background:var(--bg);border:6px solid var(--mag)}
+.steps ol{padding:0;margin:0}
+.steps p{font-size:15px;margin:.3em 0}
+.time{font:700 15px B612,sans-serif;color:var(--mag)}
+.bars{display:grid;gap:14px;margin-top:20px}
+.row{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:12px;align-items:center}
+.track{display:grid;gap:4px}
+.bar{height:22px;background:var(--line);border-radius:3px;position:relative}
+.bar i{display:block;height:100%;border-radius:3px;background:var(--blue)}
+.bar.b i{background:var(--mag)}
+.bar em{position:absolute;left:8px;top:1px;font:700 13px/20px B612,sans-serif;font-style:normal;color:#fff;mix-blend-mode:normal;text-shadow:0 0 3px #0008}
+.key{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin-top:8px}
+.key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--blue)}
+.key span.b::before{background:var(--mag)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+.rules li{margin:6px 0}
+code{font:14px "B612 Mono",monospace;background:var(--pale);padding:1px 4px;border-radius:3px;overflow-wrap:anywhere}
+.alt code{background:var(--bg)}
+.files{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin:20px 0}
+.files div{border-top:4px solid var(--blue);padding-top:10px}
+.files p{font-size:15px;margin:.2em 0}
+.btn{display:inline-flex;align-items:center;transition:transform .15s ease-out,background-color .2s ease-out;padding:12px 20px;min-height:44px;background:var(--mag);color:#fff;border-radius:6px;font-weight:600;text-decoration:none}
+.btn:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
+.tools li{border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-size:14px}
+.facts{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 16px;margin:16px 0 0}.facts dt{font-weight:600;color:var(--mute)}.facts dd{margin:0}
+.hard li{margin:6px 0}
+.fitrows{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:20px;margin-top:20px}
+.fit{border-top:4px solid var(--mag);padding-top:10px}.fit p{font-size:15px;margin:.3em 0}
+.row .bar{height:26px}
+.btn:hover{background:light-dark(#a3105f,#ff7fc4)}.btn:active{transform:scale(.97)}
+.btn.ghost{background:none;color:var(--ink);border:1px solid var(--line)}.btn.ghost:hover{background:var(--pale)}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:2px}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-block:10px}
+.top .wrap{display:flex;align-items:center;gap:20px}
+.top b{font-family:B612,sans-serif;flex:none}
+.top nav{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0}.top nav a{flex:none;font-weight:600;font-size:15px;text-decoration:none;padding:10px 0;color:var(--ink)}.top nav a:hover{color:var(--blue)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.bar i{transform-origin:left;animation:grow .6s ease-out both}
+.hero>*{animation:rise .5s ease-out both}.hero>*+*{animation-delay:.08s}
+@keyframes grow{from{transform:scaleX(0)}}@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:600px){.top b{display:none}}
+footer{border-top:6px solid var(--blue)}
+@media(max-width:760px){.hero,.pair,.cols{grid-template-columns:minmax(0,1fr)}.steps ol{grid-template-columns:minmax(0,1fr)}.steps li{padding:0 0 18px 40px}.steps li::before{top:0;bottom:0;left:8px;right:auto;width:6px;height:auto}.steps li:last-child::before{display:none}.steps li::after{top:0}.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<div class="top band"><div class="wrap"><b>J. R. Nuñez</b><nav aria-label="Sections"><a href="#fit">Role fit</a><a href="#samples">Before and after</a><a href="#accuracy">AI errors</a><a href="#workflow">Workflow</a><a href="#project">Project</a><a href="#files">Files</a></nav></div></div>
+
+<header class="band"><div class="wrap hero">
+ <div>
+  <p class="role">Project · Audio transcription review</p>
+  <h1 style="max-width:20ch">Transcription review project: correcting AI transcripts of air traffic control radio</h1>
+  <p class="lead">192 air traffic control radio recordings, drafted by AI, reviewed and corrected by me against the audio to one style guide. November to December 2026.</p>
+  <div class="figs">
+   <div><b>192</b><span>recordings, 96 to 128 hours of audio</span></div>
+   <div><b>335,280</b><span>words reviewed and corrected</span></div>
+   <div><b>29%</b><span>of AI-drafted words were wrong before review</span></div>
+   <div><b>23%</b><span>of AI callsigns fully right; I fixed the rest</span></div>
+  </div>
+  <div class="cta"><a class="btn" href="#samples">See before and after</a><a class="btn ghost" href="#files">Open the sample files</a></div>
+ </div>
+</div></header>
+
+<section class="band alt" id="fit"><div class="wrap">
+ <h2>What the reviewer role asks for, and my proof</h2>
+ <div class="fitrows" id="fitrows"></div>
+</div></section>
+
+<section class="band" id="samples"><div class="wrap">
+ <h2>Before and after</h2>
+ <p>Left: raw AI output. Right: my reviewed version. Airlines are anonymised with <code>&lt;anon type="…"/&gt;</code>; speech I could not resolve is marked <code>&lt;unclear/&gt;</code>, never guessed.</p>
+
+ <div class="pair">
+  <div class="raw"><h3>Raw AI output · 0330Z</h3><pre>Subang 791, request heading 140 initially, don't void weather. Subang 791, heading 140 approved, and stand by.
+
+Heading 140 approved, Subang 791. Tower, B2963, good morning.</pre></div>
+  <div><h3>Reviewed</h3><pre>PILOT: &lt;anon type="Cebu"/&gt; seven niner one, request heading one four zero initially to avoid weather.
+
+APP: &lt;anon type="Cebu"/&gt; seven niner one, heading one four zero approved, and stand by.
+
+PILOT: Heading one four zero approved, &lt;anon type="Cebu"/&gt; seven niner one.
+
+PILOT: Approach, uh, &lt;anon type="Airphil"/&gt; two niner six three, good morning.</pre></div>
+ </div>
+ <ul class="fix">
+  <li><mark>Callsigns:</mark> “Subang” was Cebu every time in this file; “B2963” was Airphil 2963.</li>
+  <li><mark>Meaning and speakers:</mark> “don't void weather” is “to avoid weather”; one paragraph split into pilot and controller turns, with the “uh” kept.</li>
+ </ul>
+
+ <div class="pair">
+  <div class="raw"><h3>Raw AI output · 0230Z</h3><pre>Philippine 454, descend 11,000, QNH 101. QNH 101, descend 11,000, QNH 101. Cessna 815, turn left heading 150.
+
+Left heading 150, Cessna 815.</pre></div>
+  <div><h3>Reviewed</h3><pre>APP: &lt;anon type="Philippine"/&gt; four five four, descend one one thousand, QNH one zero one two.
+
+PILOT: &lt;unclear/&gt;
+
+APP: &lt;anon type="Airphil"/&gt; two eight one five, turn left heading one five zero.
+
+PILOT: Left heading one five zero, &lt;anon type="Airphil"/&gt; two eight one five.</pre></div>
+ </div>
+ <ul class="fix">
+  <li><mark>Wrong aircraft:</mark> “Cessna 815” was Airphil 2815.</li>
+  <li><mark>Flagged, not invented:</mark> the AI made up a pilot readback; the audio is unintelligible there, so it is marked unclear.</li>
+ </ul>
+</div></section>
+
+<section class="band alt" id="accuracy"><div class="wrap">
+ <h2>AI got the numbers mostly right and the callsigns mostly wrong</h2>
+ <p>Share of words the raw AI output got right, checked word by word against my reviewed transcripts (4 sample files, 5,097 words).</p>
+ <div class="bars" id="bars"></div>
+ <p class="cap">Word error rate per file: 28.5%, 24.7%, 28.6% and 35.4%. Category figures combined across the four files and rounded.</p>
+</div></section>
+
+<section class="band" id="workflow"><div class="wrap">
+ <h2>AI drafts; every file gets a full human review</h2>
+ <p>By hand, one 30 to 40 minute file took 2 to 3 hours. With this workflow it averages 30 to 45 minutes.</p>
+ <div class="steps"><ol>
+  <li><h3>Trim</h3><p>My Python tool, built with AI coding help, cuts silences over 5 seconds.</p></li>
+  <li><h3>Draft</h3><p>TurboScribe produces the raw transcript.</p></li>
+  <li><h3>Pre-clean</h3><p>ChatGPT, taught with my paired raw and corrected examples, applies the format.</p></li>
+  <li><h3>Review</h3><p>I listen to the whole file and correct it line by line.</p></li>
+ </ol></div>
+</div></section>
+
+<section class="band alt" id="project"><div class="wrap cols">
+ <div>
+  <h2>About the project</h2>
+  <dl class="facts">
+   <dt>For</dt><dd>An undergraduate thesis</dd>
+   <dt>Audio</dt><dd>LiveATC, Manila Approach/Departure 124.800 MHz</dd>
+   <dt>Challenges</dt><dd>Static, accents, fast speech, overlapping transmissions, aviation jargon</dd>
+  </dl>
+ </div>
+ <div>
+  <h2>Style guide I applied</h2>
+  <ul class="rules">
+   <li><code>APP:</code> / <code>PILOT:</code> label on every transmission, in order</li>
+   <li>ICAO numbers: “one two four decimal four”, “niner”</li>
+   <li>Airline callsigns anonymised; flight numbers kept</li>
+   <li><code>&lt;unclear/&gt;</code> instead of a guess</li>
+   <li>Hesitations and repeats kept as spoken</li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="band" id="files"><div class="wrap">
+ <h2>Sample files</h2>
+ <p>Four full sets: raw AI output, AI pre-clean and my reviewed transcript. Audio stays in the public LiveATC archive.</p>
+ <div class="files" id="filelist"></div>
+ <a class="btn ghost" href="https://github.com/limathreeniner/atc-transcription">All files on GitHub</a>
+</div></section>
+
+<footer class="band"><div class="wrap">
+ <h2>John Raven C. Nuñez</h2>
+ <p>Aviation Communication student, National Aviation Academy of the Philippines. Available for part-time remote transcription and transcript review.</p>
+ <p class="cta"><a class="btn" href="mailto:nunez.johnravenc@gmail.com">Email me</a> <span class="cap">nunez.johnravenc@gmail.com</span></p>
+</div></footer>
+
+<script>
+{
+const data=[["Whole callsigns",23],["Airline names",22],["Flight-number digits",88],["Numbers (altitudes, headings, frequencies)",89],["All other words",78]];
+document.getElementById("bars").innerHTML=data.map(([l,a])=>`<div class="row"><span>${l}</span><div class="bar${a<50?' b':''}"><i style="width:${a}%"></i><em>${a}%</em></div></div>`).join("");
+const fit=[["Correct machine-generated transcripts","Reviewed 192 AI-drafted files in which about 29% of words were wrong."],["Apply a detailed style guide consistently","One rule set for speakers, numbers, anonymisation and uncertainty across 335,280 words."],["Flag audio that cannot be transcribed","Unintelligible speech marked <unclear/>, never filled in by guesswork."],["Fluent English, including informal speech","Fast, accented, noisy radio English; hesitations kept verbatim."]];
+document.getElementById("fitrows").innerHTML=fit.map(([a,b])=>`<div class="fit"><h3>${a}</h3><p>${b.replace(/</g,"&lt;")}</p></div>`).join("");
+const sets=["0230Z","0300Z","0330Z","0400Z"];
+document.getElementById("filelist").innerHTML=sets.map((t,i)=>`<div><h3>Sample ${i+1}</h3><p><a href="samples/${t}/1_raw_ai_output.txt">Raw AI output</a></p><p><a href="samples/${t}/2_ai_precleaned.txt">AI pre-cleaned draft</a></p><p><a href="samples/${t}/3_final_reviewed.txt">Final reviewed transcript</a></p></div>`).join("");
+
+
+}
+</script>
+</body>
+</html>

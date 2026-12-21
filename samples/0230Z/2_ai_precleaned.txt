@@ -1,0 +1,179 @@
+**RPLL-App-Dep-124800-Nov-02-2025-0230Z**
+
+APP: <anon type="Philippine"/> four five four, descend one one thousand, QNH one zero one <unclear/>.
+
+PILOT: QNH one zero one, descend one one thousand, QNH one zero one.
+
+APP: <anon type="Cessna"/> eight one five, turn left heading one five zero.
+
+PILOT: Left heading one five zero, <anon type="Cessna"/> eight one five.
+
+APP: <anon type="Philippine"/> four five four, descend <unclear/>, approved.
+
+PILOT: <anon type="Philippine"/> four five four, second.
+
+APP: <anon type="Philippine"/> four five four, descend <unclear/>.
+
+PILOT: Roger, <unclear/>, approved.
+
+APP: <anon type="Cessna"/> eight one five, descend one five zero.
+
+PILOT: Roger, <anon type="Cessna"/> eight one five, contact one two five decimal seven.
+
+APP: Roger. <anon type="Cessna"/> eight one five, descend one five zero.
+
+PILOT: Roger, direct NATA approved, final one two four decimal four.
+
+APP: <anon type="Cessna"/> eight one five, direct NATA approved, final one two four decimal four.
+
+PILOT: <anon type="Cessna"/> eight one five, descend one five zero.
+
+PILOT: Descend.
+
+PILOT: Approach, reporting <unclear/>, heading one seven zero.
+
+APP: <unclear/>, radar contact, <unclear/>, <anon type="Philippine"/> four five four, descend one one thousand, QNH one zero one two, ILS two four.
+
+PILOT: <anon type="Philippine"/> four five four, descend one one thousand, QNH one zero one two, ILS two four.
+
+APP: Roger. <anon type="Philippine"/> four five four, descend one one thousand, when cleared of weather, direct IBAZA.
+
+PILOT: Descend one one thousand, cleared of weather, direct IBAZA, <anon type="Philippine"/> four five four.
+
+APP: Roger, <unclear/>, direct IBAZA.
+
+PILOT: Direct IBAZA, <unclear/>.
+
+APP: QNH one zero one two, contact one two five decimal seven.
+
+PILOT: One two five decimal seven, QNH one zero one two.
+
+PILOT: <unclear/>, request heading one three zero, descending due weather.
+
+APP: <unclear/>, heading one three zero approved.
+
+PILOT: Heading one three zero approved, <unclear/>.
+
+PILOT: Approach, <anon type="Philippine"/> four five four, request direct NATA, when cleared of weather.
+
+APP: Roger, and when cleared of weather, proceed direct NATA.
+
+PILOT: When cleared of weather, <anon type="Philippine"/> four five four, thank you.
+
+APP: Roger. Approach, <anon type="Air Force"/> two one three two, request to maintain heading three five zero.
+
+PILOT: <unclear/>
+
+APP: <anon type="Air Force"/> two one three two, descend.
+
+PILOT: <anon type="Air Force"/> two one three two, second. Request to maintain heading three five zero after <unclear/>.
+
+APP: Roger, maintain heading three five zero after <unclear/>.
+
+PILOT: Maintain heading three five zero after <unclear/>, <anon type="Air Force"/> two one three two.
+
+APP: <anon type="Philippine"/> four five four, cleared of weather, when cleared of weather.
+
+PILOT: Roger, descend niner thousand.
+
+PILOT: Descend niner thousand, <anon type="Philippine"/> four five four.
+
+PILOT: <anon type="Cebu"/> six one seven, heading one eight zero, climbing seven thousand.
+
+APP: <anon type="Cebu"/> six one seven, radar contact, climb flight level one five zero.
+
+PILOT: Climb flight level one five zero, <anon type="Cebu"/> six one seven.
+
+APP: <anon type="Air Force"/> two eight one five, contact one two five decimal seven.
+
+PILOT: <anon type="Air Force"/> two eight one five.
+
+APP: Roger. <anon type="Philippine"/> four five four, seven papa arrival, final one two four decimal four.
+
+PILOT: Seven papa arrival, second after <anon type="Philippine"/> four five four.
+
+APP: Contact final one two four decimal four.
+
+PILOT: One two four decimal four, <anon type="Philippine"/> four five four.
+
+APP: <anon type="Air Force"/> two one three two, descend one zero thousand.
+
+PILOT: Descend one zero thousand, <anon type="Air Force"/> two one three two.
+
+APP: <anon type="Cebu"/> six one seven, turn left heading one four zero.
+
+PILOT: Heading one four zero, <anon type="Cebu"/> six one seven.
+
+PILOT: Confirm <anon type="RPC"/> nine nine six two.
+
+APP: <anon type="RPC"/> nine nine six two, good morning, go ahead.
+
+PILOT: Roger, <anon type="RPC"/> nine nine six two, cleared, cleared via MUNTI, track two seven, join MUNTI, level one four zero, squawk one two one three.
+
+PILOT: Roger. <anon type="Cebu"/> six one seven, climb flight level two three zero, standby left turn, Airbus three two zero, twelve o'clock.
+
+PILOT: Okay, climb flight level two three zero, looking out, <anon type="Cebu"/> six one seven.
+
+PILOT: Manila, <anon type="Cebu"/> five eight five.
+
+PILOT: Manila, <anon type="Cebu"/> five eight five.
+
+APP: <anon type="Cebu"/> five eight five, radar contact, climb flight level one five zero, direct IPATA.
+
+PILOT: Climb flight level one five zero, direct IPATA, <anon type="Cebu"/> five eight five.
+
+PILOT: <anon type="Cebu"/> six one seven, able direct IPATA. Request to maintain this heading for the next one zero miles, due to weather.
+
+APP: Roger, and <anon type="Cebu"/> six one seven, contact one two five decimal seven.
+
+PILOT: One two five decimal seven, <anon type="Cebu"/> six one seven.
+
+PILOT: Approach, <anon type="Cebu"/> six one two niner, good morning.
+
+APP: <anon type="Cebu"/> six one two niner, good morning, radar contact, maintain flight level one seven zero.
+
+PILOT: Maintain flight level one seven zero, <anon type="Blue Jay"/> six one two niner.
+
+APP: <anon type="Air Force"/> two one three two, descend <unclear/>, when clear of weather, direct NATAI.
+
+PILOT: Descend <unclear/>, when clear of weather, direct NATAI, <anon type="Air Force"/> two one three two.
+
+PILOT: Approach, <anon type="Blue Jay"/> six one two niner, request right heading one eight zero.
+
+APP: <anon type="Blue Jay"/> six one two niner, approved.
+
+PILOT: One eight zero, <anon type="Blue Jay"/> six one two niner.
+
+PILOT: Approach, <anon type="Air Force"/> two one three two, request heading zero one zero, sir.
+
+APP: <anon type="Air Force"/> two one three two, heading zero one zero approved, final one two four decimal four.
+
+PILOT: Final one two four decimal four, <anon type="Air Force"/> two one three two.
+
+APP: <anon type="Cebu"/> five eight five, climb flight level two five zero.
+
+PILOT: Two five zero, <anon type="Cebu"/> five eight five.
+
+PILOT: Approach, <anon type="Blue Jay"/> six one two niner, request heading one seven zero.
+
+APP: Heading one seven zero, approved.
+
+PILOT: Thanks, sir, <anon type="Blue Jay"/> six one two niner.
+
+PILOT: Approach, good morning, <anon type="Philippine"/> five zero seven, maintain heading seven thousand.
+
+APP: <anon type="Philippine"/> five zero seven, good morning, radar contact, climb flight level one five zero, direct BUCAL.
+
+APP: <anon type="Philippine"/> five zero seven, confirm direct MALAI?
+
+PILOT: Direct BUCAL.
+
+PILOT: Direct BUCAL, <anon type="Philippine"/> five zero seven.
+
+PILOT: Approach, <unclear/>, climb seven thousand, left heading two four zero.
+
+APP: <unclear/>, radar contact, turn left direct BORIS, climb flight level one five zero.
+
+PILOT: Left direct BORIS, climb flight level one five zero, <unclear/>.
+
+APP: <anon type="Cebu"/> five eight five, contact <unclear/>.
