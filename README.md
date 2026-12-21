@@ -1,8 +1,8 @@
 # ATC transcription review project
 
-Project page and sample files from transcribing 192 recordings (96 to 128 hours) of Manila Approach/Departure radio (LiveATC, 124.800 MHz) for an undergraduate thesis. Raw AI drafts were reviewed against the audio and corrected to one consistent style.
+Project page and sample files from transcribing 192 recordings (96 to 128 hours) of Manila Approach/Departure radio (LiveATC, 124.800 MHz) for an undergraduate thesis, November to December 2026. Raw AI drafts were reviewed against the audio and corrected to one consistent style.
 
-Live page: https://limathreeniner.github.io/atc-transcription/
+Live page: https://limathreeniner.github.io/Audio-Transcription-Review-Project/
 
 ## Contents
 
